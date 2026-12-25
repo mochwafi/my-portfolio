@@ -5,54 +5,67 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mochammad Wafi Zainudin | Administrasi Gudang dan Logistik</title>
 <meta name="description" content="Portofolio Mochammad Wafi Zainudin: administrasi gudang, operasional logistik, dan kontrol inventaris di Blora, Jawa Tengah.">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#eef1f4;--card:#fff;--ink:#0f2138;--soft:#4a5a70;--navy:#12365f;--on:#fff;--yellow:#f5b800;--line:#cdd5df;--link:#12365f}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b1625;--card:#132238;--ink:#eaf0f7;--soft:#a9b8cb;--navy:#1b4576;--line:#2b405c;--link:#9cc6f5}}
+:root{color-scheme:dark;--bg:#0b1120;--card:#131c30;--line:#25314a;--ink:#e9eef8;--soft:#9aa8c2;--accent:#ffb224;--blue:#7fb2ff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif}
-a{color:var(--link)}
-a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
-h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1.05}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 'IBM Plex Sans',system-ui,sans-serif}
+a{color:var(--blue)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,nav b{font-family:Sora,system-ui,sans-serif;line-height:1.15;letter-spacing:-.02em}
 .w{max-width:1040px;margin:auto;padding:0 20px}
-header{background:var(--navy);color:var(--on)}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:18px;padding-bottom:18px}
-nav a{color:var(--on);text-decoration:none;margin-right:18px}
-nav a:hover{color:var(--yellow)}
-nav b{font:700 24px 'Barlow Condensed',sans-serif}
-.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center;padding-top:44px;padding-bottom:64px}
-h1{font-size:clamp(48px,8vw,88px)}
-.role{font:600 26px/1.25 'Barlow Condensed',sans-serif;color:var(--yellow);margin:16px 0}
-.btn{display:inline-block;padding:11px 22px;margin:22px 10px 0 0;border:2px solid var(--yellow);border-radius:4px;color:var(--on);font-weight:600;text-decoration:none}
-.btn.main{background:var(--yellow);color:#0f2138}
-.tag{background:var(--card);color:var(--ink);border-radius:8px;overflow:hidden;max-width:340px;width:100%;justify-self:end}
-.tag::before{content:"";display:block;height:14px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 14px,#0f2138 14px 28px)}
-.tag img{display:block;width:100%;height:300px;object-fit:cover;object-position:top}
-dl{display:grid;grid-template-columns:auto 1fr;padding:8px 18px 14px}
-dt,dd{padding:7px 0;border-bottom:1px solid var(--line)}
-dt{color:var(--soft);padding-right:18px}dd{font-weight:600}
-section{padding-top:60px}
-h2{font-size:42px;margin-bottom:22px}
-.job{display:grid;grid-template-columns:150px 1fr;background:var(--card);border:1px solid var(--line);border-radius:6px;margin-bottom:14px;overflow:hidden}
-.year{background:var(--navy);color:var(--on);font:700 26px 'Barlow Condensed',sans-serif;padding:22px 16px;border-right:6px solid var(--yellow)}
-.body{padding:20px 24px}
-h3{font-size:27px}
-.org{color:var(--soft);margin:4px 0 10px}
-ul{padding-left:20px}li{margin-bottom:5px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}
-.grid>div{border-top:4px solid var(--yellow);padding-top:12px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:12px 0 0}
-.chips li{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:4px 11px;margin:0}
-footer{background:var(--navy);color:var(--on);margin-top:72px;padding:48px 0}
-footer h2{margin-bottom:8px}
-@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.tag{justify-self:start}.job{grid-template-columns:1fr}.year{padding:10px 20px;border-right:0;border-bottom:5px solid var(--yellow)}}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,17,32,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:14px;padding-bottom:14px}
+.bar a{color:var(--soft);text-decoration:none;margin-right:18px;font-size:15px}
+.bar a:hover{color:var(--accent)}
+header{background:linear-gradient(transparent 45%,var(--bg)),linear-gradient(rgba(127,178,255,.09) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(127,178,255,.09) 1px,transparent 1px) 0 0/44px 44px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:24px}
+h1{font-size:clamp(36px,6vw,64px)}
+.role{color:var(--accent);font-size:20px;line-height:1.5;margin:18px 0 12px}
+.hero p:not(.role){color:var(--soft)}
+.btn{display:inline-block;margin:26px 10px 0 0;padding:11px 24px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-weight:600;text-decoration:none}
+.btn:hover{border-color:var(--accent)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#0b1120}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:14px;max-width:320px;width:100%;justify-self:end}
+.tag img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:14px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;padding:16px 6px 4px;font-size:14px}
+dt{color:var(--soft)}dd{font-weight:600}
+section{padding-top:80px}
+h2{font-size:clamp(27px,4vw,36px);margin-bottom:32px}
+.job{display:grid;grid-template-columns:130px 1fr}
+.year{color:var(--accent);font:600 15px Sora,sans-serif;padding-top:24px}
+.body{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin:0 0 20px 28px}
+.body::before{content:"";position:absolute;left:-35px;top:28px;width:13px;height:13px;border-radius:50%;background:var(--accent);z-index:1}
+.body::after{content:"";position:absolute;left:-30px;top:0;bottom:-22px;width:2px;background:var(--line)}
+h3{font-size:19px}
+.org{color:var(--blue);margin:4px 0 12px;font-size:15px}
+ul{padding-left:18px}li{margin-bottom:6px;color:var(--soft)}li::marker{color:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.grid p{margin-top:12px;color:var(--soft)}.grid p b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:14px 0 0}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:3px 13px;margin:0;color:var(--ink);font-size:14px}
+footer{margin-top:96px;padding:64px 0;border-top:1px solid var(--line);text-align:center}
+footer h2{margin-bottom:12px}footer p{color:var(--soft)}
+@media(max-width:760px){.hero,.grid,.job{grid-template-columns:1fr}.hero{padding-top:40px}.tag{justify-self:start}.year{padding:0 0 8px 28px}}
+.job .body{cursor:pointer;transition:border-color .2s}.job .body:hover{border-color:var(--accent)}
+.more{background:none;border:1px solid var(--line);border-radius:999px;color:var(--accent);font:600 14px 'IBM Plex Sans',sans-serif;padding:6px 16px;cursor:pointer}
+dialog{margin:auto;width:min(560px,calc(100% - 32px));max-height:85vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:20px}
+dialog[open]{animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.95)}}
+dialog::backdrop{background:rgba(3,7,18,.75);backdrop-filter:blur(6px)}
+.pop{padding:28px}.pop .year{padding:0;margin-bottom:8px}
+.close{float:right;width:40px;height:40px;margin-left:12px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;cursor:pointer}
+.more:focus-visible,.close:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+body:has(dialog[open]){overflow:hidden}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
 </style>
 </head>
 <body>
+<nav><div class="w bar"><b>Wafi Zainudin</b><div><a href="#pengalaman">Pengalaman</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></div></div></nav>
 <header>
-<nav class="w"><b>Wafi Zainudin</b><div><a href="#pengalaman">Pengalaman</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></div></nav>
 <div class="w hero">
 <div>
 <h1>Mochammad Wafi Zainudin</h1>
@@ -67,19 +80,9 @@ footer h2{margin-bottom:8px}
 </header>
 <main class="w">
 <section id="pengalaman"><h2>Pengalaman kerja</h2>
-<article class="job"><div class="year">2025–2026</div><div class="body"><h3>Staf Administrasi Gudang dan Operasional Dapur</h3><p class="org">SPPG Jiken 1, Program Makan Bergizi Gratis</p><ul>
-<li>Mengelola stok bahan pangan harian yang bergerak cepat dengan metode FIFO.</li>
-<li>Menerima dan memverifikasi barang dari pemasok, serta mencatat arus keluar-masuk setiap hari.</li>
-<li>Menyusun rekap stok, jadwal staf, dan membantu administrasi penggajian.</li>
-<li>Berkoordinasi dengan tim dapur dan terlibat dalam pengolahan makanan sesuai standar kebersihan dan jadwal distribusi.</li></ul></div></article>
-<article class="job"><div class="year">2018–2021</div><div class="body"><h3>Head of Warehouse dan Staf Administrasi Logistik</h3><p class="org">PT Sarana GSS Trembul, pemasok peralatan ladang minyak</p><ul>
-<li>Bertanggung jawab atas gudang transit alat berat: penerimaan, penyimpanan, dan pengiriman ke proyek.</li>
-<li>Memeriksa fisik barang dengan checklist dan memisahkan barang layak dan rusak.</li>
-<li>Mengelola database stok, invoice, surat jalan, dan dokumen pengiriman.</li>
-<li>Mendukung administrasi personalia dan koordinasi lintas divisi.</li></ul></div></article>
-<article class="job"><div class="year">2019–2023</div><div class="body"><h3>Pengembang Web dan Pemasaran Digital</h3><p class="org">Freelance</p><ul>
-<li>Membuat lebih dari 100 situs profil usaha dan landing page UMKM dengan Blogger, Google Sites, dan HTML.</li>
-<li>Melayani 50+ klien dari Amerika Serikat dan Kanada melalui pemasaran di Facebook.</li></ul></div></article>
+<article class="job"><div class="year">2025–2026</div><div class="body"><h3>Staf Administrasi Gudang dan Operasional Dapur</h3><p class="org">SPPG Jiken 1, Program Makan Bergizi Gratis</p><button class="more" type="button">Lihat detail</button></div></article>
+<article class="job"><div class="year">2018–2021</div><div class="body"><h3>Head of Warehouse dan Staf Administrasi Logistik</h3><p class="org">PT Sarana GSS Trembul, pemasok peralatan ladang minyak</p><button class="more" type="button">Lihat detail</button></div></article>
+<article class="job"><div class="year">2019–2023</div><div class="body"><h3>Pengembang Web dan Pemasaran Digital</h3><p class="org">Freelance</p><button class="more" type="button">Lihat detail</button></div></article>
 </section>
 <section id="keahlian"><h2>Keahlian</h2><div class="grid">
 <div><h3>Logistik dan gudang</h3><ul class="chips"><li>Manajemen stok</li><li>Inbound dan outbound</li><li>Rotasi FIFO</li><li>Cek kondisi barang</li><li>Analisis inventaris</li><li>Gudang transit alat berat</li></ul></div>
@@ -89,5 +92,25 @@ footer h2{margin-bottom:8px}
 </div></section>
 </main>
 <footer id="kontak"><div class="w"><h2>Butuh staf gudang atau admin yang teliti?</h2><p>Hubungi saya di <a style="color:#fff" href="mailto:mochwafizainudin@gmail.com">mochwafizainudin@gmail.com</a> atau lihat <a style="color:#fff" href="https://linkedin.com/in/mochammad-wafi-zainudin-67899b330">profil LinkedIn</a>.</p><a class="btn main" href="https://wa.me/6282323042434">Chat WhatsApp</a></div></footer>
+<dialog id="p0" aria-labelledby="t0"><div class="pop"><button class="close" type="button" aria-label="Tutup">×</button><p class="year">2025–2026</p><h3 id="t0">Staf Administrasi Gudang dan Operasional Dapur</h3><p class="org">SPPG Jiken 1, Program Makan Bergizi Gratis</p><ul>
+<li>Mengelola stok bahan pangan harian yang bergerak cepat dengan metode FIFO.</li>
+<li>Menerima dan memverifikasi barang dari pemasok, serta mencatat arus keluar-masuk setiap hari.</li>
+<li>Menyusun rekap stok, jadwal staf, dan membantu administrasi penggajian.</li>
+<li>Berkoordinasi dengan tim dapur dan terlibat dalam pengolahan makanan sesuai standar kebersihan dan jadwal distribusi.</li></ul></div></dialog>
+<dialog id="p1" aria-labelledby="t1"><div class="pop"><button class="close" type="button" aria-label="Tutup">×</button><p class="year">2018–2021</p><h3 id="t1">Head of Warehouse dan Staf Administrasi Logistik</h3><p class="org">PT Sarana GSS Trembul, pemasok peralatan ladang minyak</p><ul>
+<li>Bertanggung jawab atas gudang transit alat berat: penerimaan, penyimpanan, dan pengiriman ke proyek.</li>
+<li>Memeriksa fisik barang dengan checklist dan memisahkan barang layak dan rusak.</li>
+<li>Mengelola database stok, invoice, surat jalan, dan dokumen pengiriman.</li>
+<li>Mendukung administrasi personalia dan koordinasi lintas divisi.</li></ul></div></dialog>
+<dialog id="p2" aria-labelledby="t2"><div class="pop"><button class="close" type="button" aria-label="Tutup">×</button><p class="year">2019–2023</p><h3 id="t2">Pengembang Web dan Pemasaran Digital</h3><p class="org">Freelance</p><ul>
+<li>Membuat lebih dari 100 situs profil usaha dan landing page UMKM dengan Blogger, Google Sites, dan HTML.</li>
+<li>Melayani 50+ klien dari Amerika Serikat dan Kanada melalui pemasaran di Facebook.</li></ul></div></dialog>
+<script>
+document.querySelectorAll('.job .body').forEach((card,i)=>{
+  const d=document.getElementById('p'+i);
+  card.addEventListener('click',()=>d.showModal());
+  d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.close'))d.close()});
+});
+</script>
 </body>
 </html>
